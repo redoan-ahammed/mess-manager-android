@@ -1,12 +1,12 @@
-# Mess Manager Android App — মেস ম্যানেজার | Meal, Bazaar & Mess Expense Management
+# Mess Manager Android App | Meal, Bazaar & Mess Expense Management
 
-**Mess Manager (মেস ম্যানেজার)** is a free, native Android app for managing a shared mess / hostel / bachelor flat in Bangladesh and West Bengal: daily meal entry, bulk meal input, bazaar (grocery) expenses, fixed costs, member deposits, electricity bill splitting, monthly meal-rate calculation, member-wise balance (due / refund), and printable PDF monthly reports with correct Bengali text.
+**Mess Manager** is a free, native Android app for managing a shared mess / hostel / bachelor flat in Bangladesh and West Bengal: daily meal entry, bulk meal input, bazaar (grocery) expenses, fixed costs, member deposits, electricity bill splitting, monthly meal-rate calculation, member-wise balance (due / refund), and printable PDF monthly reports with correct Bengali text.
 
-**Keywords:** mess manager app, মেস ম্যানেজার, meal management, mess meal calculator, bazaar hisab, বাজার হিসাব, meal rate calculator, hostel mess management, bachelor mess, shared flat expense tracker, deposit management, electricity bill split, monthly mess report PDF, Bengali mess app, Android Java app.
+**Keywords:** mess manager app, meal management, mess meal calculator, bazaar hisab, bazaar expense, meal rate calculator, hostel mess management, bachelor mess, shared flat expense tracker, deposit management, electricity bill split, monthly mess report PDF, Bengali mess app, Android Java app.
 
 ## Features
 - Dashboard with monthly summary, total due, meal rate, charts and member balances
-- Daily meal entry (সকাল / দুপুর / রাত) and bulk meal entry with direct meal-count input
+- Daily meal entry (breakfast / lunch / dinner) and bulk meal entry with direct meal-count input
 - Bazaar expense entries with receipts, fixed costs and per-member extra bills
 - Member deposits, balance calculation — who pays extra, who gets a refund
 - Electricity bill: meter readings, unit rate, equal or device-based splitting
@@ -18,7 +18,7 @@
 
 ---
 
-মেস ম্যানেজার — Android App v24.0 (Final)
+Mess Manager — Android App v24.0 (Final)
 
 Native Android app (Java, no WebView), package `com.redoan.messmanager`, versionCode 24.
 Signed with the same key as v14/v15 — update-installs over them, existing data is kept
@@ -29,14 +29,14 @@ Signed with the same key as v14/v15 — update-installs over them, existing data
   cloche with gold accent; adaptive + round + monochrome (themed) icons, all densities.
   Splash screen matches, with fade/scale animation and double-launch guard; welcome
   popup on first launch.
-- **Bulk meal input rebuilt**: date picker, per-member সকাল/দুপুর/রাত segmented
-  না/হ্যাঁ/ডাবল chips that visibly change on tap (with haptics), সব হ্যাঁ/না/ডাবল helpers,
+- **Bulk meal input rebuilt**: date picker, per-member breakfast/lunch/dinner segmented
+  No/Yes/Double chips that visibly change on tap (with haptics), all-Yes/No/Double helpers,
   member search, direct meal-count entry per member, live totals preview, save
   confirmation summary, entries list with edit (loads toggles + direct values) and
   delete with Undo.
 - **All web v14 features**: Dashboard (stats, due banner, expense donut, daily trend,
   balance cards, notices, recent activity), Meals (date chips, toggles, all-dates
-  summary, meal report PDF/PNG/share, লাইভ মিল লিংক modal with copy + preview,
+  summary, meal report PDF/PNG/share, live meal link modal with copy + preview,
   `meal.html?m=&y=` pattern), Bulk, Bazaar (receipt MKT-xxxxxx), Fixed (6 types +
   extra bill), Deposits (progress bars), Report (table+totals, native PDF with
   Developer Redoan, CSV, PNG, WhatsApp share, close month, next-month notice),
@@ -54,11 +54,11 @@ Signed with the same key as v14/v15 — update-installs over them, existing data
   section animations, ripple feedback, about screen.
 - **Themes/fonts**: 8 themes (Forest Green, Forest Green Dark, Midnight Blue,
   Sunset Violet, Charcoal Dark, Sakura Light, Ocean Breeze, Amber Gold), 8 PDF
-  templates (ক্লাসিক সাদা-সবুজ, মডার্ন ডার্ক, মিনিমাল, এলিগেন্ট কালো-গোল্ড, রয়্যাল গোল্ড,
-  স্কাই নীল, রেট্রো ভিন্টেজ, ইকো সবুজ), font size + native font style choices
+  templates (Classic White-Green, Modern Dark, Minimal, Elegant Black-Gold, Royal Gold,
+  Sky Blue, Retro Vintage, Eco Green), font size + native font style choices
   (Bengali shaping stays correct), meal-times setting, year selector 2024–2028.
-- Seed (fresh install only): Dec 2026 — 12 members, 526.5 meals, bazaar ৳41,660,
-  fixed ৳23,250, extra ৳167 × তুষার/রবিউল/মশিউর, deposits ৳44,825.
+- Seed (fresh install only): Dec 2026 — 12 members, 526.5 meals, bazaar BDT 41,660,
+  fixed BDT 23,250, extra BDT 167 x Tushar/Robiul/Mashiur, deposits BDT 44,825.
 
 ## Build
 Gradle project included (AGP 9.1.1). The delivered APK was built with direct Android
@@ -123,10 +123,10 @@ Developer Redoan
   FAB/sheet behaviour still needs an on-device look.
 
 ## v21.0 changelog (December meal correction)
-- December 2026 মশিউর meals corrected 50 → 49 (Redoan's correction).
-  Fresh-install seed now has মশিউর 49, December total 526.5 meals,
-  meal rate ৳79.13 (41,660 / 526.5); total due unchanged ৳65,411.
-- Existing installs: one-time migration — if December 2026 মশিউর direct
+- December 2026 Mashiur meals corrected 50 → 49 (Redoan's correction).
+  Fresh-install seed now has Mashiur 49, December total 526.5 meals,
+  meal rate BDT 79.13 (41,660 / 526.5); total due unchanged BDT 65,411.
+- Existing installs: one-time migration — if December 2026 Mashiur direct
   meal total is exactly 50 it becomes 49 once, guarded by a settings flag
   (`migratedMashiurDec2026Meals49`) so it never re-applies if the value is
   later edited back. Other months/members/data untouched.
@@ -140,25 +140,25 @@ Developer Redoan
   needs Redoan's check.
 
 ## v22.0 changelog (December deposits)
-- December 2026 deposits (টাকা জমা) added as dictated by Redoan:
-  তুষার 4000, রবিউল 5000, মশিউর 3500, ফয়সাল 3000, নাজমুল 4000,
-  মুয়াজ 3665, মেহেদী 3500, আমান 4100, রেদোয়ান 3500, দিদার 3500,
-  জাহিদ 3500, আলিম 3500 — total ৳44,765, dated 2026-12-01, note জমা.
+- December 2026 deposits added as dictated by Redoan:
+  Tushar 4000, Robiul 5000, Mashiur 3500, Foysal 3000, Nazmul 4000,
+  Muaz 3665, Mehedi 3500, Aman 4100, Redoan 3500, Didar 3500,
+  Zahid 3500, Alim 3500 — total BDT 44,765, dated 2026-12-01.
 - Fresh-install seed includes these deposits. Existing installs: one-time
   migration (`migratedDec2026Deposits`) adds them only if December 2026 has
   no deposits yet; if deposits already exist it skips, so no duplicates.
   Other data untouched.
-- December check: total meals 526.5, meal rate ৳79.13, total due ৳65,411,
-  deposits ৳44,765, remaining due ৳20,646.
+- December check: total meals 526.5, meal rate BDT 79.13, total due BDT 65,411,
+  deposits BDT 44,765, remaining due BDT 20,646.
 - Footer/About version text corrected to v22.0.
 
 ## v23.0 changelog (December deposit correction)
-- December 2026 দিদার deposit corrected 3500 → 3560 (Redoan's correction).
-  Total deposits ৳44,825, remaining due ৳20,586 (65,411 − 44,825).
-- Fresh-install seed has দিদার 3560. Existing installs: one-time migration
-  (`migratedDidarDec2026Deposit3560`) updates the v22-migrated দিদার entry
-  (2026-12-01, note জমা, exactly 3500) to 3560 once; installs without
-  December deposits receive the full corrected set (দিদার 3560) from the
+- December 2026 Didar deposit corrected 3500 → 3560 (Redoan's correction).
+  Total deposits BDT 44,825, remaining due BDT 20,586 (65,411 − 44,825).
+- Fresh-install seed has Didar 3560. Existing installs: one-time migration
+  (`migratedDidarDec2026Deposit3560`) updates the v22-migrated Didar entry
+  (2026-12-01, exactly 3500) to 3560 once; installs without
+  December deposits receive the full corrected set (Didar 3560) from the
   v22 migration logic. No duplicates, other data untouched.
 - Footer/About version text corrected to v23.0.
 
@@ -168,11 +168,11 @@ Developer Redoan
   search (dashboard member / bazaar / bulk) -> Back clears the search;
   any section -> Back returns to the previous section in navigation
   history, step by step, ultimately the dashboard; dashboard (root) ->
-  Back shows an exit-confirm sheet (বের হবেন?) and only exits on confirm.
+  Back shows an exit-confirm sheet and only exits on confirm.
 - Section navigation history is maintained on every `go()` (bottom nav,
   More grid, quick-add FAB, header settings, PDF preview); PDF preview
-  "ফিরে যান" now uses the same back stack. Bottom-nav highlight (incl.
-  shopping/about/pdf-preview under আরো), header title and FAB visibility
+  "Go back" now uses the same back stack. Bottom-nav highlight (incl.
+  shopping/about/pdf-preview under More), header title and FAB visibility
   re-sync on every render/back step. Logout/lock clears history.
 - Predictive back enabled (`enableOnBackInvokedCallback`) so gesture back
   on Android 13+ follows the same stack; sheets register in a stack so
@@ -181,8 +181,8 @@ Developer Redoan
   current section, back history and search text instead of dropping to
   the dashboard.
 - Footer/About version text corrected to v24.0. No other function changes;
-  December data unchanged (526.5 meals, মশিউর 49, deposits ৳44,825,
-  remaining due ৳20,586; migrations idempotent).
+  December data unchanged (526.5 meals, Mashiur 49, deposits BDT 44,825,
+  remaining due BDT 20,586; migrations idempotent).
 
 ## License
 MIT - see LICENSE. Copyright (c) 2027 Redoan Ahammed.
