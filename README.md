@@ -183,3 +183,6 @@ Developer Redoan
 - Footer/About version text corrected to v24.0. No other function changes;
   December data unchanged (526.5 meals, মশিউর 49, deposits ৳44,825,
   remaining due ৳20,586; migrations idempotent).
+
+## License
+MIT - see LICENSE. Copyright (c) 2027 Redoan Ahammed.
